@@ -45,7 +45,7 @@ and imported.
   * Default: `false`
 * **node-version-matrix**:
   * Versions of Node.js to test on, as a JSON array.
-  * Default: `'[22, 24, 26]'`
+  * Default: `'[22, 24, 26, 27]'`
 * **test-setup-command**:
   * Command used to set up the package before running npm tests.
     Will run between `npm-setup-command` and `npm-test-command`.

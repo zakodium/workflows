@@ -136,7 +136,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         if: ${{ matrix.enabled }}
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         if: ${{ matrix.enabled }}
         with:
           node-version: ${{ inputs.node-version }}
